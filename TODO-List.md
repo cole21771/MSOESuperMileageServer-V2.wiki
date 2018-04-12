@@ -6,19 +6,21 @@
 - [ ] Convert the application to a PWA
 - [ ] Research Service runner production instance with auto release pulling
 
-# Location Stuffs
-- [ ] Start Component Inheritance For Map
+# Tiles
+- [ ] Look into creating a custom MultiGraphComponent with ngx-chart's custom chart
+- [ ] Fix Graph and NumberDisplay css / html so they fit nicer in the mat card components
 - [ ] Find a Angular 5 Google Maps library
-- [ ] Create LocationService
+- [ ] Create Map Tile
 
 # Review Data
-- [ ] Lots of stuff
-
-# Home
-- [ ] Decide if display always is still needed
+- [ ] Think about page layout
+- [ ] Ability to playback logs / recordings
 
 # Admin
+- [ ] Ability to edit views in json?
+- [ ] Ability to send data / commands back to vehicle
+
+# Admin (future)
 - [ ] Allow creation of graphs
 - [ ] Allow creation of views
 - [ ] Change selected config
-- [ ] Come up with ways to send data back

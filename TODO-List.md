@@ -1,3 +1,11 @@
+### HIGHEST PRIORITY (Release 1)
+- [ ] Fix CSS on NumberDisplay
+- [ ] Display errors correctly
+- [ ] Display markers correctly
+- [ ] Test location stuffs
+- [ ] Come up with views for competition
+- [ ] Add map controls (with showControls property in config) to MapComponent
+
 ### Priority Tasks
 - [ ] Redesign AppComponent
 - [ ] Add tests everywhere

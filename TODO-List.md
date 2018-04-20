@@ -1,14 +1,14 @@
 # HIGHEST PRIORITY (`Release 1`)
-- [ ] Fix CSS on NumberDisplay
+- [X] Fix CSS on NumberDisplay
 - [ ] Display errors correctly
-- [ ] Display markers correctly
-- [ ] Test location stuffs
+- [X] Display markers correctly
+- [X] Test location stuffs
 - [ ] Come up with views for competition
 - [ ] Add map controls (with `showControls` property in config) to `MapComponent`
 
 ## Other tasks (Nice to haves)
 - [ ] Look into creating a custom `MultiGraphComponent` with ngx-chart's custom chart
-- [ ] Fix Graph and NumberDisplay css / html so they fit nicer in the mat card components
+- [X] Fix Graph and NumberDisplay css / html so they fit nicer in the mat card components
 
 # After Competition
 ## "Priority" Tasks

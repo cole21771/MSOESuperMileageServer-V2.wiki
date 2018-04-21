@@ -1,6 +1,6 @@
 # HIGHEST PRIORITY (`Release 1`)
 - [X] Fix CSS on NumberDisplay
-- [ ] Display errors correctly
+- [X] Display errors correctly
 - [X] Display markers correctly
 - [X] Test location stuffs
 - [ ] Come up with views for competition

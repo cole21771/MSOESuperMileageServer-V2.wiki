@@ -3,15 +3,17 @@
 - [X] Display errors correctly
 - [X] Display markers correctly
 - [X] Test location stuffs
-- [ ] Come up with views for competition
-- [ ] Add map controls (with `showControls` property in config) to `MapComponent`
+- [X] Come up with view for competition
 
 ## Other tasks (Nice to haves)
-- [ ] Look into creating a custom `MultiGraphComponent` with ngx-chart's custom chart
 - [X] Fix Graph and NumberDisplay css / html so they fit nicer in the mat card components
 
 # After Competition
 ## "Priority" Tasks
+- [ ] Move LapTime stuff to it's own component
+- [ ] 
+- [ ] Add map controls (with `showControls` property in config) to `MapComponent`
+- [ ] Look into creating a custom `MultiGraphComponent` with ngx-chart's custom chart
 - [ ] Redesign AppComponent
 - [ ] Add tests everywhere
 

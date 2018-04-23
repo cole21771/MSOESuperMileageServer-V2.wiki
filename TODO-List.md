@@ -11,7 +11,7 @@
 # After Competition
 ## "Priority" Tasks
 - [ ] Move LapTime stuff to it's own component
-- [ ] 
+- [ ] When Lap increments, change color of polyline on map
 - [ ] Add map controls (with `showControls` property in config) to `MapComponent`
 - [ ] Look into creating a custom `MultiGraphComponent` with ngx-chart's custom chart
 - [ ] Redesign AppComponent

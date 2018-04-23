@@ -10,6 +10,7 @@
 
 # After Competition
 ## "Priority" Tasks
+- [ ] Look into activeEntries to display markers & such
 - [ ] Move LapTime stuff to it's own component
 - [ ] When Lap increments, change color of polyline on map
 - [ ] Add map controls (with `showControls` property in config) to `MapComponent`

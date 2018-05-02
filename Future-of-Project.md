@@ -1,11 +1,9 @@
 # Ideas (No matter how insane)
-## Machine Learning
-* Outputs -> To coast, or not to coast
-* Outputs -> Lines displayed over a video feed from the front of the vehicle
 
-## Custom tiles
-* Accelerometer, maybe using a 3d model? (that would be epic)
-* Vehicle front and back
+## MOAR Custom tiles
+* Accelerometer, maybe using a 3d model (that would be epic) or maybe just a simple graph. 
+* Vehicle front and back display allowing for things like temperature & carbon monoxide levels (also changing colors based on the values?)
+* MultiGraph tile allowing for a y axis on both sides
 
 ## View Configurator
 * Uses current tile system to allow for drag and drop / resizable tiles to create views
@@ -13,8 +11,18 @@
 
 ## Speed improvements
 * Support for data clumping to improve ability for client data to remain accurate & instill integrity
-* ^ comes from two things, the client cannot handle faster than data coming in every 250ms & the fact that the client is disconnected from the server when you are not viewing the page and thus you lose data when not looking at it. 
+* ^ comes from two things, the client cannot handle faster than data coming in every 250ms & the fact that the client is disconnected from the server when you are not viewing the page and thus you lose data when not looking at it.
+* Maybe looking into things like [µWS](https://github.com/uNetworking/uWebSockets) with use with Socket.IO
+* Possibly some research into [Java](https://github.com/socketio/socket.io-client-java) / [C++](https://github.com/socketio/socket.io-client-cpp) [Socket.IO](https://github.com/socketio/socket.io) or equivalent to see performance differences
 
 ## Replay system
 * Uses .svm files to allow realtime playback of session logs / recordings in full
 * Ability to "trim" a session log and save it as a recording
+
+## Proper login system
+* Sessions are essential to this part of the project as we don't want people to encounter a glitch with the application, refresh the page, have to log in again and potentially miss potentially important data. 
+* Users will be pretty simple with only a few attributes, mainly an admin attribute that would allow users to send commands back to the vehicle to change how it performs or maybe send messages to the driver via the display.
+
+## Machine Learning
+* Outputs -> To coast, or not to coast
+* Outputs -> Lines displayed over a video feed from the front of the vehicle

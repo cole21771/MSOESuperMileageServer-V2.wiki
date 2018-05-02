@@ -12,7 +12,7 @@
 
 ## Speed improvements
 * Support for data clumping to improve ability for client data to remain accurate & instill integrity
-* ^ comes from two things, the client cannot handle faster than data coming in every 250ms & the fact that the client is disconnected from the server when you are not viewing the page and thus you lose data when not looking at it.
+* ^ comes from two things, the client cannot handle faster than data coming in every 250ms & the fact that when the user is not viewing the page, the client is disconnected from the server and thus you lose data when the page is not being rendered.
 * Maybe looking into things like [µWS](https://github.com/uNetworking/uWebSockets) with use with Socket.IO
 * Possibly some research into [Java](https://github.com/socketio/socket.io-client-java) / [C++](https://github.com/socketio/socket.io-client-cpp) [Socket.IO](https://github.com/socketio/socket.io) or equivalent to see performance differences
 

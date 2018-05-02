@@ -4,6 +4,7 @@
 * Accelerometer, maybe using a 3d model (that would be epic) or maybe just a simple graph. 
 * Vehicle front and back display allowing for things like temperature & carbon monoxide levels (also changing colors based on the values?)
 * MultiGraph tile allowing for a y axis on both sides
+* Something that allows percentage based things to be display based on what they are. (Motor RPM uses car style RPM meter, throttle position could be basically a bar chart, etc)
 
 ## View Configurator
 * Uses current tile system to allow for drag and drop / resizable tiles to create views

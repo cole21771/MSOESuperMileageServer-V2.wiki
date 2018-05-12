@@ -18,7 +18,7 @@
 * Possibly some research into [Java](https://github.com/socketio/socket.io-client-java) / [C++](https://github.com/socketio/socket.io-client-cpp) [Socket.IO](https://github.com/socketio/socket.io) or equivalent to see performance differences
 
 ## Replay system
-* Uses .svm files to allow realtime playback of session logs / recordings in full
+* Uses .smv files to allow realtime playback of session logs / recordings in full
 * Ability to "trim" a session log and save it as a recording
 
 ## Proper login system

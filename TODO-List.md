@@ -21,6 +21,7 @@
 ## Dev Tasks
 - [ ] Convert the application to a PWA
 - [ ] Research Service runner production instance with auto release pulling
+- [ ] Move Google material icons to hotlinking again
 
 ## Review Data
 - [ ] Think about page layout

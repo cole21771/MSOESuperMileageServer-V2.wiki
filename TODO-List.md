@@ -22,6 +22,7 @@
 - [ ] Convert the application to a PWA
 - [ ] Research Service runner production instance with auto release pulling
 - [ ] Move Google material icons to hotlinking again
+- [ ] Upgrade to Angular 6
 
 ## Review Data
 - [ ] Think about page layout

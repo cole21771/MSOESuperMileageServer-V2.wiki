@@ -1,5 +1,5 @@
 # Ideas (No matter how insane)
-**Note**: If you are coming here from **SDL Project Descriptions 2019**, this is all tentative. None of this is guaranteed to happen next year. Also please note that there will most likely be a large update to this document on Monday (5/7/2018) and that this document is constantly being updated with new ideas. 
+**Note**: If you are coming here from **SDL Project Descriptions 2019**, this is all tentative. None of this is guaranteed to happen next year.
 
 ## MOAR Custom tiles
 * Accelerometer, maybe using a 3d model (that would be epic) or maybe just a simple graph. 

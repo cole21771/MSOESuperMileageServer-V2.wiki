@@ -23,6 +23,6 @@
 * Sessions are essential to this part of the project as we don't want people to encounter a glitch with the application, refresh the page, have to log in again and potentially miss potentially important data. 
 * Users will be pretty simple with only a few attributes, mainly an admin attribute that would allow users to send commands back to the vehicle to change how it performs or maybe send messages to the driver via the display.
 
-## Machine Learning
+## Machine Learning?
 * Outputs -> To coast, or not to coast
 * Outputs -> Lines displayed over a video feed from the front of the vehicle
